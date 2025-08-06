@@ -495,7 +495,13 @@ figure img{
     }
 
     #about {
+        scroll-margin-top: 0;
         padding: 1rem 2.5rem;
+        height: 30rem;
+    }
+
+    #blog-page {
+        scroll-margin-top: 90px;
     }
 
     .fa-book-open {
