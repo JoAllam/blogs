@@ -1,6 +1,4 @@
 @import url('./CSS Reset.css');
-@import url('./index.css');
-@import url('./blogs.css');
 
 :root {
     --black: #1D1616;
@@ -14,8 +12,8 @@
 
 /* * {
     border: 1px solid black;
-} */
-
+}
+ */
 header {
     display: flex;
     flex-direction: column;
@@ -24,6 +22,7 @@ header {
 .nav {
     display: flex;
     justify-content: space-around;
+    align-items: center;
     position: fixed;
     z-index: 99;
     padding: 1rem;
@@ -42,10 +41,11 @@ header {
 }
 
 nav {
-    width: 30%;
+    width: 35%;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    transition: all 300ms ease-in-out;
 }
 
 nav a {
@@ -92,6 +92,17 @@ nav a:hover {
 nav a:hover::before {
     -webkit-transform: scaleY(1);
     transform: scaleY(1);
+}
+
+#menu {
+    display: none;
+    font-size: 4rem;
+    cursor: pointer;
+}
+
+.appear {
+    transform: translateX(0);
+    opacity: 1;
 }
 
 footer {
@@ -151,7 +162,7 @@ footer {
 }
 
 lottie-player {
-    width: 500px;
+    width: 50%;
     height: 300px;
 }
 
@@ -183,6 +194,8 @@ lottie-player {
     width: 90%;
     display: flex;
     justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 #blogs section .blog {
@@ -360,3 +373,144 @@ figure img{
     color: #080808;
 }
 
+@media (max-width: 768px) and (min-width: 561px) {
+    :root {
+        font-size: 90%;
+    }
+
+    nav {
+        width: 40%;
+    }
+
+    .hero {
+        font-size: 2.5rem;
+    }
+
+    #typing {
+        width: 20rem;
+    }
+
+    lottie-player {
+        width: 80%;
+    }
+}
+
+@media (max-width: 560px) and (min-width: 426px) {
+    :root {
+        font-size: 80%;
+    }
+
+    nav {
+        width: 25%;
+        position: absolute;
+        flex-direction: column;
+        justify-content: space-around;
+        height: 15rem;
+        top: 102px;
+        right: 0;
+        background-color: var(--darkred);
+        opacity: 0;
+        transform: translatex(110px);
+    }
+
+    nav a {
+        color: var(--black);
+    }
+
+    #menu {
+        display: block;
+        position: absolute;
+        top: 25%;
+        right: 6%;
+    }
+
+    .hero {
+        font-size: 2rem;
+    }
+
+    #typing {
+        width: 15rem;
+    }
+
+    .index section {
+        text-align: center;
+        flex-direction: column;
+        height: auto;
+    }
+
+    lottie-player {
+        width: 100%;
+    }
+    footer {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 425px) {
+    :root {
+        font-size: 70%;
+    }
+
+    nav {
+        width: 25%;
+        position: absolute;
+        flex-direction: column;
+        justify-content: space-around;
+        height: 15rem;
+        top: 70px;
+        right: 0;
+        background-color: var(--darkred);
+        opacity: 0;
+        transform: translatex(110px);
+    }
+
+    nav a {
+        color: var(--black);
+    }
+
+    #menu {
+        display: block;
+        position: absolute;
+        top: 25%;
+        right: 6%;
+    }
+
+    .hero {
+        font-size: 1.8rem;
+        margin-top: 90px;
+    }
+
+    #typing {
+        width: 14rem;
+    }
+
+    .index section {
+        text-align: center;
+        flex-direction: column;
+        height: auto;
+    }
+
+    lottie-player {
+        width: 70%;
+    }
+
+    #about {
+        padding: 1rem 2.5rem;
+    }
+
+    .fa-book-open {
+        font-size: 6rem;
+    }
+
+    #about h3 {
+        font-size: 2.5rem;
+    }
+
+    .fa-brands {
+        font-size: 3rem;
+    }
+
+    footer {
+        font-size: 1.2rem;
+    }
+}

@@ -9,4 +9,10 @@ document.addEventListener("DOMContentLoaded", () => {
             button.classList.add('hidden');
         }
     })
+
+    let menu = document.getElementById("menu");
+    let nav = document.querySelector('nav');
+    menu.addEventListener('click', () => {
+        nav.classList.toggle('appear');
+    })
 })
